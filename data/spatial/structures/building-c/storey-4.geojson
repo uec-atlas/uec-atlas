@@ -261,15 +261,11 @@
           "ja": "401講義室",
           "en": "Lecture Room 401"
         },
-        "alternateName": {
-          "ja": [
-            "C401"
-          ]
-        },
         "usage": "lecture",
         "maximumAttendeeCapacity": 48,
         "maximumExamAttendeeCapacity": 48,
-        "seatType": "movable"
+        "seatType": "movable",
+        "roomNumber": "C401"
       }
     },
     {
@@ -309,15 +305,11 @@
           "ja": "402講義室",
           "en": "Lecture Room 402"
         },
-        "alternateName": {
-          "ja": [
-            "C402"
-          ]
-        },
         "usage": "lecture",
         "maximumAttendeeCapacity": 48,
         "maximumExamAttendeeCapacity": 48,
-        "seatType": "movable"
+        "seatType": "movable",
+        "roomNumber": "C402"
       }
     }
   ]

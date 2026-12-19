@@ -266,11 +266,6 @@
           "ja": "337講義室",
           "en": "Lecture Room 337"
         },
-        "alternateName": {
-          "ja": [
-            "東6-337"
-          ]
-        },
         "roomNumber": "東6-337",
         "maximumAttendeeCapacity": 92,
         "maximumExamAttendeeCapacity": 53,

@@ -120,7 +120,8 @@
           "ja": "110実験室",
           "en": "Laboratory 110"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D110"
       }
     },
     {
@@ -164,7 +165,8 @@
           "ja": "105実験室",
           "en": "Laboratory 105"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D105"
       }
     },
     {
@@ -208,7 +210,8 @@
           "ja": "103実験室",
           "en": "Laboratory 103"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D103"
       }
     },
     {
@@ -264,7 +267,8 @@
           "ja": "101実験室",
           "en": "Laboratory 101"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D101"
       }
     },
     {

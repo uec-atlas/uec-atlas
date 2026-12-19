@@ -122,11 +122,6 @@
           "ja": "201講義室",
           "en": "Lecture Room 201"
         },
-        "alternateName": {
-          "ja": [
-            "東6-201"
-          ]
-        },
         "roomNumber": "東6-201",
         "maximumAttendeeCapacity": 30,
         "maximumExamAttendeeCapacity": 20,
@@ -278,11 +273,6 @@
         "name": {
           "ja": "237講義室",
           "en": "Lecture Room 237"
-        },
-        "alternateName": {
-          "ja": [
-            "東6-237"
-          ]
         },
         "roomNumber": "東6-237",
         "maximumAttendeeCapacity": 92,
@@ -579,11 +569,6 @@
         "name": {
           "ja": "204講義室",
           "en": "Lecture Room 204"
-        },
-        "alternateName": {
-          "ja": [
-            "東6-204"
-          ]
         },
         "roomNumber": "東6-204",
         "maximumAttendeeCapacity": 42,

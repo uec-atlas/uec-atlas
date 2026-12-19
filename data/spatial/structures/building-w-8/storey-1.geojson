@@ -76,11 +76,6 @@
           "ja": "132講義室",
           "en": "Lecture Room 132"
         },
-        "alternateName": {
-          "ja": [
-            "西8-132"
-          ]
-        },
         "roomNumber": "西8-132",
         "maximumAttendeeCapacity": 108,
         "maximumExamAttendeeCapacity": 72,
@@ -201,11 +196,6 @@
         "name": {
           "ja": "131講義室",
           "en": "Lecture Room 131"
-        },
-        "alternateName": {
-          "ja": [
-            "西8-131"
-          ]
         },
         "roomNumber": "西8-131",
         "maximumAttendeeCapacity": 196,

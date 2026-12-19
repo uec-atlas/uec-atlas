@@ -171,14 +171,14 @@
         "containedInPlace": "uar:spatial/D72R26EL",
         "type": "PracticeRoom",
         "name": {
-          "ja": "計算機実験室",
-          "en": "Laboratory 計算機"
+          "ja": "計算機実験室"
         },
         "alternateName": {
           "ja": [
             "CED115"
           ]
         },
+        "roomNumber": "西9-115",
         "category": "computer"
       }
     },
@@ -1297,11 +1297,6 @@
         "name": {
           "ja": "135講義室",
           "en": "Lecture Room 135"
-        },
-        "alternateName": {
-          "ja": [
-            "西9-135"
-          ]
         },
         "roomNumber": "西9-135",
         "maximumAttendeeCapacity": 180,

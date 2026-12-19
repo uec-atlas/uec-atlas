@@ -139,11 +139,6 @@
           "ja": "101講義室",
           "en": "Lecture Room 101"
         },
-        "alternateName": {
-          "ja": [
-            "西2-101"
-          ]
-        },
         "roomNumber": "西2-101",
         "maximumAttendeeCapacity": 123,
         "maximumExamAttendeeCapacity": 82,
@@ -226,11 +221,6 @@
           "ja": "106講義室",
           "en": "Lecture Room 106"
         },
-        "alternateName": {
-          "ja": [
-            "西2-106"
-          ]
-        },
         "roomNumber": "西2-106",
         "maximumAttendeeCapacity": 36,
         "maximumExamAttendeeCapacity": 24,
@@ -312,11 +302,6 @@
         "name": {
           "ja": "105講義室",
           "en": "Lecture Room 105"
-        },
-        "alternateName": {
-          "ja": [
-            "西2-105"
-          ]
         },
         "roomNumber": "西2-105",
         "maximumAttendeeCapacity": 36,

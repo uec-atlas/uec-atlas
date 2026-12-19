@@ -63,11 +63,6 @@
         "name": {
           "ja": "241講義室"
         },
-        "alternateName": {
-          "ja": [
-            "東5-241"
-          ]
-        },
         "roomNumber": "東5-241",
         "maximumAttendeeCapacity": 234,
         "maximumExamAttendeeCapacity": 156,

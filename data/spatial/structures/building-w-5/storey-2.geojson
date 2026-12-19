@@ -135,11 +135,6 @@
           "ja": "209講義室",
           "en": "Lecture Room 209"
         },
-        "alternateName": {
-          "ja": [
-            "西5-209"
-          ]
-        },
         "roomNumber": "西5-209",
         "maximumAttendeeCapacity": 150,
         "maximumExamAttendeeCapacity": 94,
@@ -629,11 +624,6 @@
         "name": {
           "ja": "214講義室",
           "en": "Lecture Room 214"
-        },
-        "alternateName": {
-          "ja": [
-            "西5-214"
-          ]
         },
         "roomNumber": "西5-214",
         "maximumAttendeeCapacity": 54,

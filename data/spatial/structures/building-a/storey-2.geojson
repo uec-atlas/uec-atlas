@@ -68,11 +68,6 @@
           "ja": "201講義室",
           "en": "Lecture Room 201"
         },
-        "alternateName": {
-          "ja": [
-            "A201"
-          ]
-        },
         "roomNumber": "A201",
         "maximumAttendeeCapacity": 151,
         "maximumExamAttendeeCapacity": 151,
@@ -139,11 +134,6 @@
         "name": {
           "ja": "202講義室",
           "en": "Lecture Room 202"
-        },
-        "alternateName": {
-          "ja": [
-            "A202"
-          ]
         },
         "roomNumber": "A202",
         "maximumAttendeeCapacity": 86,

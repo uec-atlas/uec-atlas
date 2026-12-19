@@ -307,11 +307,6 @@
           "ja": "201講義室",
           "en": "Lecture Room 201"
         },
-        "alternateName": {
-          "ja": [
-            "西6-201"
-          ]
-        },
         "roomNumber": "西6-201",
         "maximumAttendeeCapacity": 118,
         "maximumExamAttendeeCapacity": 77,

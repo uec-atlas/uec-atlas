@@ -242,7 +242,8 @@
           "ja": "309実験室",
           "en": "Laboratory 309"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D309"
       }
     },
     {
@@ -282,7 +283,8 @@
           "ja": "308実験室",
           "en": "Laboratory 308"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D308"
       }
     },
     {
@@ -338,7 +340,8 @@
           "ja": "301実験室",
           "en": "Laboratory 301"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D301"
       }
     },
     {
@@ -394,7 +397,8 @@
           "ja": "306実験室",
           "en": "Laboratory 306"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D306"
       }
     },
     {
@@ -450,7 +454,8 @@
           "ja": "303実験室",
           "en": "Laboratory 303"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D303"
       }
     }
   ]

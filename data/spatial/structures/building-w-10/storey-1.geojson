@@ -298,11 +298,6 @@
           "ja": "103講義室",
           "en": "Lecture Room 103"
         },
-        "alternateName": {
-          "ja": [
-            "西10-103"
-          ]
-        },
         "roomNumber": "西10-103",
         "maximumAttendeeCapacity": 77,
         "maximumExamAttendeeCapacity": 48,
@@ -350,11 +345,6 @@
           "ja": "105講義室",
           "en": "Lecture Room 105"
         },
-        "alternateName": {
-          "ja": [
-            "西10-105"
-          ]
-        },
         "roomNumber": "西10-105",
         "maximumAttendeeCapacity": 36,
         "maximumExamAttendeeCapacity": 24,
@@ -397,11 +387,6 @@
         "name": {
           "ja": "115講義室",
           "en": "Lecture Room 115"
-        },
-        "alternateName": {
-          "ja": [
-            "西10-115"
-          ]
         },
         "roomNumber": "西10-115",
         "maximumAttendeeCapacity": 85,
@@ -462,11 +447,6 @@
           "ja": "113講義室",
           "en": "Lecture Room 113"
         },
-        "alternateName": {
-          "ja": [
-            "西10-113"
-          ]
-        },
         "roomNumber": "西10-113",
         "maximumAttendeeCapacity": 77,
         "maximumExamAttendeeCapacity": 48,
@@ -513,11 +493,6 @@
         "name": {
           "ja": "111講義室",
           "en": "Lecture Room 111"
-        },
-        "alternateName": {
-          "ja": [
-            "西10-111"
-          ]
         },
         "roomNumber": "西10-111",
         "maximumAttendeeCapacity": 85,
@@ -569,11 +544,6 @@
         "name": {
           "ja": "109講義室",
           "en": "Lecture Room 109"
-        },
-        "alternateName": {
-          "ja": [
-            "西10-109"
-          ]
         },
         "roomNumber": "西10-109",
         "maximumAttendeeCapacity": 36,

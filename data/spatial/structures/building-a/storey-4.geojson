@@ -735,11 +735,6 @@
           "ja": "403講義室",
           "en": "Lecture Room 403"
         },
-        "alternateName": {
-          "ja": [
-            "A403"
-          ]
-        },
         "roomNumber": "A403",
         "maximumAttendeeCapacity": 81,
         "maximumExamAttendeeCapacity": 81,
@@ -791,11 +786,6 @@
           "ja": "402講義室",
           "en": "Lecture Room 402"
         },
-        "alternateName": {
-          "ja": [
-            "A402"
-          ]
-        },
         "roomNumber": "A402",
         "maximumAttendeeCapacity": 45,
         "maximumExamAttendeeCapacity": 30,
@@ -842,11 +832,6 @@
         "name": {
           "ja": "401講義室",
           "en": "Lecture Room 401"
-        },
-        "alternateName": {
-          "ja": [
-            "A401"
-          ]
         },
         "roomNumber": "A401",
         "maximumAttendeeCapacity": 81,

@@ -47,7 +47,12 @@
       },
       "properties": {
         "containedInPlace": "uar:spatial/6NFOXOQK",
-        "type": "Room"
+        "type": "Room",
+        "name": {
+          "ja": "UEC Cafe"
+        },
+        "roomNumber": "西9-202",
+        "usage": "lounge"
       }
     },
     {
@@ -567,6 +572,7 @@
             "CED235"
           ]
         },
+        "roomNumber": "西9-235",
         "category": "computer"
       }
     },
@@ -634,6 +640,7 @@
         "name": {
           "ja": "CED Hub"
         },
+        "roomNumber": "西9-213",
         "usage": "lounge"
       }
     },
@@ -865,8 +872,16 @@
         ]
       },
       "properties": {
-        "containedInPlace": "uar:spatial/6NFOXOQK",
-        "type": "Room"
+        "containedInPlace": "uar:spatial/D72R26EL",
+        "type": "Classroom",
+        "name": {
+          "ja": "eDX Hybrid Classroom",
+          "en": "eDX Hybrid Classroom"
+        },
+        "roomNumber": "西9-201",
+        "maximumAttendeeCapacity": 40,
+        "maximumExamAttendeeCapacity": 40,
+        "seatType": "movable"
       }
     },
     {

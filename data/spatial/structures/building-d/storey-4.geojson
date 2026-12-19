@@ -218,7 +218,8 @@
           "ja": "403実験室",
           "en": "Laboratory 403"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D403"
       }
     },
     {

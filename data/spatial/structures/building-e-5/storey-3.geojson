@@ -64,11 +64,6 @@
           "ja": "341講義室",
           "en": "Lecture Room 341"
         },
-        "alternateName": {
-          "ja": [
-            "東5-341"
-          ]
-        },
         "roomNumber": "東5-341",
         "maximumAttendeeCapacity": 137,
         "maximumExamAttendeeCapacity": 137,

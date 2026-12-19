@@ -272,7 +272,8 @@
           "ja": "202実験室",
           "en": "Laboratory 202"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D202"
       }
     },
     {
@@ -320,7 +321,8 @@
           "ja": "209実験室",
           "en": "Laboratory 209"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D209"
       }
     },
     {
@@ -360,7 +362,8 @@
           "ja": "204実験室",
           "en": "Laboratory 204"
         },
-        "category": "science"
+        "category": "science",
+        "roomNumber": "D204"
       }
     },
     {

@@ -112,11 +112,6 @@
           "ja": "101講義室",
           "en": "Lecture Room 101"
         },
-        "alternateName": {
-          "ja": [
-            "A101"
-          ]
-        },
         "roomNumber": "A101",
         "maximumAttendeeCapacity": 151,
         "maximumExamAttendeeCapacity": 151,
@@ -183,11 +178,6 @@
         "name": {
           "ja": "102講義室",
           "en": "Lecture Room 102"
-        },
-        "alternateName": {
-          "ja": [
-            "A102"
-          ]
         },
         "roomNumber": "A102",
         "maximumAttendeeCapacity": 86,

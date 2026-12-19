@@ -95,11 +95,6 @@
           "ja": "222講義室",
           "en": "Lecture Room 222"
         },
-        "alternateName": {
-          "ja": [
-            "東4-222"
-          ]
-        },
         "roomNumber": "東4-222",
         "maximumAttendeeCapacity": 96,
         "maximumExamAttendeeCapacity": 64,
@@ -796,11 +791,6 @@
         "name": {
           "ja": "201講義室",
           "en": "Lecture Room 201"
-        },
-        "alternateName": {
-          "ja": [
-            "東4-201"
-          ]
         },
         "roomNumber": "東4-201",
         "maximumAttendeeCapacity": 141,
