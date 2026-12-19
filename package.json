@@ -3,13 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "sparql": "pnpm -F sparql",
     "web": "pnpm -F web",
     "lint": "biome check --fix"
   },
   "license": "MIT",
-  "packageManager": "pnpm@10.28.0",
+  "packageManager": "pnpm@12.30.1",
   "devDependencies": {
-    "@biomejs/biome": "^2.4.9"
+    "@biomejs/biome": "^2.6.11"
   }
 }

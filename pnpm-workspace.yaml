@@ -1,8 +1,14 @@
 packages:
-  - sparql
   - web
 
-onlyBuiltDependencies:
-  - esbuild
-  - sharp
-  - workerd
+allowBuilds:
+  '@fortawesome/fontawesome-common-types': false
+  '@fortawesome/free-solid-svg-icons': false
+  '@parcel/watcher': false
+  esbuild: true
+  sharp: true
+  workerd: true
+
+minimumReleaseAgeExclude:
+  - cf@1.2.0
+  - maplibre-gl@6.23.0

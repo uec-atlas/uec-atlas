@@ -3,8 +3,6 @@ import { createRequire } from "node:module";
 import { getIconData, stringToIcon } from "@iconify/utils";
 import type { Plugin } from "vite";
 
-const require = createRequire(import.meta.url);
-
 export function iconSpritePlugin(): Plugin {
   const iconIds = new Set<string>();
   // biome-ignore lint/suspicious/noExplicitAny: IconifyJSON
@@ -15,6 +13,7 @@ export function iconSpritePlugin(): Plugin {
   let buildPromise: Promise<string> | null = null;
 
   async function getSprite(): Promise<string> {
+    const require = createRequire(import.meta.url);
     if (spriteCache && iconIds.size === lastIconCount) return spriteCache;
 
     buildPromise ??= (async () => {

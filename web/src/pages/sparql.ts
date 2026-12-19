@@ -1,4 +1,5 @@
 import type { APIRoute } from "astro";
+import { env } from "cloudflare:workers";
 
 async function handleSparqlRequest(
   context: Parameters<APIRoute>[0],
@@ -8,7 +9,7 @@ async function handleSparqlRequest(
   const url = new URL(request.url);
   const accept = request.headers.get("accept") || "";
 
-  const endpoint = locals.runtime.env.SPARQL_ENDPOINT;
+  const endpoint = env.SPARQL_ENDPOINT;
 
   if (!endpoint) {
     return new Response("SPARQL_ENDPOINT is not defined", { status: 500 });
@@ -126,7 +127,7 @@ async function handleSparqlRequest(
       headers: cacheHeaders,
     });
 
-    const ctx = locals.runtime.ctx;
+    const ctx = locals.cfContext;
     if (ctx?.waitUntil) {
       ctx.waitUntil(cache.put(cacheKey, putResponse));
     } else {

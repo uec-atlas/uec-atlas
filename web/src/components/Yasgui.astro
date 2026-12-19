@@ -1,12 +1,12 @@
 ---
 import { toFullURL } from "@/utils/url";
-import "@triply/yasgui/build/yasgui.min.css";
+import "@zazuko/yasgui/build/yasgui.min.css";
 ---
 
 <yasgui-component data-endpoint={toFullURL("/sparql")}></yasgui-component>
 
 <script>
-  import yasgui from "@triply/yasgui";
+  import yasgui from "@zazuko/yasgui";
 
   class YasguiComponent extends HTMLElement {
     connectedCallback() {

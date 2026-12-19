@@ -11,12 +11,12 @@ const ontology = await getOntology("organization");
 if (!ontology) throw new Error("Ontology not found");
 
 const jsonLd = await resolveContext(allJSONLD);
-const allOrganizationsNQuads = await jsonLdToNQuads(
-  ontology,
-  jsonLd as JsonLdDocument,
-);
 
 export const GET: APIRoute = async () => {
+  const allOrganizationsNQuads = await jsonLdToNQuads(
+    ontology,
+    jsonLd as JsonLdDocument,
+  );
   return new Response(allOrganizationsNQuads, {
     headers: {
       "Access-Control-Allow-Origin": "*",

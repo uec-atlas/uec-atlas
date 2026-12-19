@@ -1,4 +1,4 @@
-FROM alpine:3.24 AS builder
+FROM alpine:3.25.1 AS builder
 
 RUN apk add --no-cache openjdk21-jdk bash
 
@@ -12,7 +12,7 @@ COPY ./src /app/src
 RUN chmod +x ./gradlew && ./gradlew build
 RUN chmod +x ./build-tdb2.sh && ./build-tdb2.sh
 
-FROM alpine:3.24
+FROM alpine:3.25.1
 RUN apk add --no-cache openjdk21-jre-headless bash
 WORKDIR /app
 

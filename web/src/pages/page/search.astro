@@ -34,7 +34,7 @@ SELECT ?sub ?nameJa ?nameEn ?type WHERE {
 }
 `;
 
-const searchResult = await Astro.locals.runtime.env.SELF.fetch(
+const searchResult = await Astro.locals.cfContext.exports.default.fetch(
   toFullURL("/sparql"),
   {
     method: "POST",

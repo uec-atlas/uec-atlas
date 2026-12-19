@@ -17,8 +17,10 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss(), iconSpritePlugin()],
     optimizeDeps: {
-      esbuildOptions: {
-        target: "esnext",
+      rolldownOptions: {
+        transform: {
+          target: "esnext",
+        },
       },
     },
     define: {

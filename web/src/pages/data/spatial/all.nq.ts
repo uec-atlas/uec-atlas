@@ -17,12 +17,11 @@ const jsonLdWithoutGeometries = {
     geometry: undefined
   })),
 };
-const allSpatialNQuads = await jsonLdToNQuads(
-  ontology,
-  jsonLdWithoutGeometries,
-);
-
 export const GET: APIRoute = async () => {
+  const allSpatialNQuads = await jsonLdToNQuads(
+    ontology,
+    jsonLdWithoutGeometries,
+  );
   return new Response(allSpatialNQuads, {
     headers: {
       "Access-Control-Allow-Origin": "*",

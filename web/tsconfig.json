@@ -2,17 +2,23 @@
   "extends": "astro/tsconfigs/strict",
   "include": [
     ".astro/types.d.ts",
-    "**/*"
+    "**/*",
+    "./.cloudflare/types/index.d.ts"
   ],
   "exclude": [
     "dist"
   ],
   "compilerOptions": {
     "target": "esnext",
-    "baseUrl": ".",
     "paths": {
       "@/*": [
         "./src/*"
+      ],
+      "generated/*": [
+        "./generated/*"
+      ],
+      "icon-plugin": [
+        "./icon-plugin.ts"
       ]
     }
   }

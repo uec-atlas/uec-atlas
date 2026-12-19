@@ -8,13 +8,13 @@ repositories {
 }
 
 dependencies {
-    implementation "org.eclipse.jetty:jetty-server:12.1.10"
-    implementation "org.eclipse.jetty.ee10:jetty-ee10-servlet:12.1.10"
-    implementation "org.eclipse.jetty.http2:jetty-http2-server:12.1.10"
-    implementation "org.eclipse.jetty.compression:jetty-compression-gzip:12.1.10"
-    implementation "org.eclipse.jetty.compression:jetty-compression-zstandard:12.1.10"
-    implementation "org.eclipse.jetty.compression:jetty-compression-server:12.1.10"
-    implementation "org.apache.jena:jena-tdb2:6.1.0"
+    implementation "org.eclipse.jetty:jetty-server:12.1.16"
+    implementation "org.eclipse.jetty.ee10:jetty-ee10-servlet:12.1.16"
+    implementation "org.eclipse.jetty.http2:jetty-http2-server:12.1.16"
+    implementation "org.eclipse.jetty.compression:jetty-compression-gzip:12.1.16"
+    implementation "org.eclipse.jetty.compression:jetty-compression-zstandard:12.1.16"
+    implementation "org.eclipse.jetty.compression:jetty-compression-server:12.1.16"
+    implementation "org.apache.jena:jena-tdb2:6.4.0"
 }
 
 jar {

@@ -31,9 +31,9 @@ UEC Atlasは、以下のような構成になっています。
 開発コンテナー(Dev Container)を使用して、プロジェクトのルートディレクトリにある`.devcontainer/devcontainer.json`ファイルに基づいて開発環境を構築することができます。
 
 手動で環境を構築する場合は、以下を参考にしてください。
-- Node.js: v24以上
-- pnpm: v10以上
-- Python: v3.10以上
+- Node.js: v26以上
+- pnpm: v12以上
+- Python: v3.14以上
 
 Webサイトの開発にはNode.jsとpnpmが、データの処理にはPythonが必要です。`package.json`および`requirements.txt`に記載された依存関係をインストールしてください。
 

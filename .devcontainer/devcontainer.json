@@ -1,11 +1,13 @@
 {
-	"image": "mcr.microsoft.com/devcontainers/typescript-node:24-trixie",
+	"image": "mcr.microsoft.com/devcontainers/typescript-node:26-trixie",
 	"postCreateCommand": "/bin/bash .devcontainer/post-create.sh",
 	"forwardPorts": [
 		4321
 	],
 	"features": {
-		"ghcr.io/devcontainers/features/python": {}
+		"ghcr.io/devcontainers/features/python": {
+			"version": "3.14"
+		}
 	},
 	"remoteEnv": {
 		"PATH": "${containerWorkspaceFolder}/.venv/bin:${containerEnv:PATH}"

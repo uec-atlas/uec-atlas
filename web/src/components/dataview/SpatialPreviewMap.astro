@@ -12,7 +12,7 @@ interface Props extends HTMLAttributes<"div"> {
   {...Astro.props}></maplibre-map>
 
 <script>
-  import maplibregl from "maplibre-gl";
+  import * as maplibregl from "maplibre-gl";
   import { bbox } from "@turf/turf";
 
   class MaplibreMap extends HTMLElement {
