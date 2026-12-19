@@ -1,5 +1,5 @@
 import cloudflare from "@astrojs/cloudflare";
-import svelte from "@astrojs/svelte";
+import vue from "@astrojs/vue";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "astro/config";
 import { iconSpritePlugin } from "./icon-plugin";
@@ -13,7 +13,7 @@ export default defineConfig({
     checkOrigin: false,
   },
 
-  integrations: [svelte()],
+  integrations: [vue()],
   vite: {
     plugins: [tailwindcss(), iconSpritePlugin()],
     optimizeDeps: {

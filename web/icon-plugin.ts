@@ -62,12 +62,12 @@ export function iconSpritePlugin(): Plugin {
     name: "icon-sprite-plugin",
     enforce: "pre",
     async transform(code: string, id: string) {
-      if (id.includes("node_modules") || !/\.(svelte|astro|ts|js)$/.test(id))
+      if (id.includes("node_modules") || !/\.(vue|astro|ts|js)$/.test(id))
         return null;
 
       const [filePath] = id.split("?");
       const content =
-        filePath.endsWith(".astro") || filePath.endsWith(".svelte")
+        filePath.endsWith(".astro") || filePath.endsWith(".vue")
           ? await fs.readFile(filePath, "utf-8").catch(() => code) // codeがすでにトランスパイル済みの場合があるため
           : code;
 

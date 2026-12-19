@@ -1,12 +1,14 @@
 /** biome-ignore-all lint/suspicious/noExplicitAny: generic component props */
-import type { Component as SvelteComponent } from "svelte";
+import type { Component as VueComponent } from "vue";
 
-type AnyComponent = ((props: any) => unknown) | SvelteComponent<any>;
+type AnyComponent = ((props: any) => unknown) | VueComponent;
 export type ComponentProps<Component> = Component extends (
   props: infer P,
 ) => unknown
   ? P
-  : Component extends SvelteComponent<infer P>
+  : Component extends abstract new (
+        ...args: any[]
+      ) => { $props: infer P }
     ? P
     : never;
 
@@ -27,8 +29,7 @@ type DataViewSectionItem<V extends object> = {
 };
 
 export type DataViewItem<V extends object> =
-  | DataViewSectionItem<V>
-  | DataViewComponentItem<V, AnyComponent>;
+  DataViewSectionItem<V> | DataViewComponentItem<V, AnyComponent>;
 
 export const defineDataViewItems =
   <V extends object>() =>

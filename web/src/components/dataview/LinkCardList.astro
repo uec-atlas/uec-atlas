@@ -1,8 +1,8 @@
 ---
-import LinkCardListSvelte from "./LinkCardList.svelte";
+import LinkCardListVue from "./LinkCardList.vue";
 import type { ComponentProps } from "./types";
 
-type Props = ComponentProps<typeof LinkCardListSvelte>;
+type Props = ComponentProps<typeof LinkCardListVue>;
 ---
 
-<LinkCardListSvelte client:load {...Astro.props} />
+<LinkCardListVue client:load {...Astro.props} />

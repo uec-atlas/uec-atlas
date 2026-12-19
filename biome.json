@@ -16,7 +16,10 @@
   "linter": {
     "enabled": true,
     "rules": {
-      "recommended": true
+      "preset": "recommended",
+      "style": {
+        "useVueMultiWordComponentNames": "off"
+      }
     }
   },
   "javascript": {
@@ -48,9 +51,7 @@
   },
   "overrides": [
     {
-      "includes": [
-        "**/*.astro"
-      ],
+      "includes": ["**/*.astro", "**/*.vue"],
       "linter": {
         "rules": {
           "style": {
